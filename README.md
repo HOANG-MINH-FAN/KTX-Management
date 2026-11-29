@@ -129,18 +129,54 @@ git push origin main
 
 ---
 
+
 ## 8. Các thư mục chính
 
 ```text
 src/main/java/com/dormitory/
-├── controller/    → Xử lý yêu cầu từ website
-├── entity/        → Các đối tượng Sinh viên, Phòng,...
-└── repository/    → Làm việc với Database
+│
+├── config/                 → Cấu hình ứng dụng
+├── controller/             → Xử lý yêu cầu từ người dùng
+├── entity/                 → Các lớp đối tượng dữ liệu
+│   └── enums/              → Các kiểu dữ liệu liệt kê
+├── repository/             → Truy vấn và làm việc với Database
+├── security/               → Xác thực, đăng nhập và phân quyền
+├── service/                → Xử lý nghiệp vụ hệ thống
+│   └── impl/                → Triển khai các nghiệp vụ
+├── fee/                    → Xử lý các chức năng liên quan đến phí
+│
+└── exchange/               → Chức năng trao đổi đồ
+    ├── controller/         → Xử lý yêu cầu trao đổi
+    ├── dto/                → Đối tượng truyền dữ liệu
+    ├── entity/             → Các đối tượng dữ liệu trao đổi
+    ├── repository/         → Truy vấn dữ liệu trao đổi
+    └── service/            → Xử lý nghiệp vụ trao đổi
+        └── impl/            → Triển khai nghiệp vụ trao đổi
+
 
 src/main/resources/
-├── templates/     → Các trang HTML
-└── static/        → CSS, hình ảnh,...
+│
+├── templates/              → Các trang giao diện HTML
+│   ├── admin/              → Giao diện quản trị viên
+│   ├── student/            → Giao diện sinh viên
+│   ├── exchange/           → Giao diện trao đổi đồ
+│   ├── maintenance/        → Giao diện bảo trì
+│   ├── notifications/      → Giao diện thông báo
+│   └── layout/             → Bố cục giao diện dùng chung
+│
+└── static/
+    ├── css/                → Các tệp định dạng giao diện
+    ├── js/                 → Các tệp JavaScript
+    └── images/             → Hình ảnh và tài nguyên
+
+
+Các tệp quan trọng:
+│
+├── dormitory_db.sql        → Cơ sở dữ liệu quản lý ký túc xá
+├── exchangedata.sql        → Dữ liệu chức năng trao đổi đồ
+└── pom.xml                 → Cấu hình Maven và thư viện dự án
 ```
+
 
 ## ⭐ Quy tắc đơn giản
 
